@@ -5,4 +5,5 @@ const EXCUSE = "Sorry I'm late — my cat held a town hall on my keyboard and th
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
+// Deterministic: the same excuse is written on every run.
 writeFileSync(`${outDir}/entry.txt`, EXCUSE, 'utf8');
